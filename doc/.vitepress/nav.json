@@ -1,0 +1,48 @@
+{
+ "sidebar": [
+  {
+   "text": "User's Guide",
+   "items": [
+    {
+     "text": "Introduction",
+     "link": "/introduction"
+    },
+    {
+     "text": "Get Started",
+     "link": "/installation"
+    },
+    {
+     "text": "Usage Guidelines",
+     "link": "/usage/",
+     "items": [
+      {
+       "text": "System",
+       "link": "/usage/system"
+      },
+      {
+       "text": "SSL Certificate",
+       "link": "/usage/ssl"
+      },
+      {
+       "text": "Licenses",
+       "link": "/usage/licenses"
+      },
+      {
+       "text": "Applications",
+       "link": "/usage/applications"
+      },
+      {
+       "text": "System Updates",
+       "link": "/usage/admin"
+      },
+      {
+       "text": "Notifications",
+       "link": "/usage/notifications"
+      }
+     ],
+     "collapsed": true
+    }
+   ]
+  }
+ ]
+}
